@@ -1,11 +1,998 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+	<main class="site-shell">
+		<section class="hero" id="inicio">
+			<nav class="nav" aria-label="Principal">
+				<a class="brand" href="#inicio" aria-label="SodaSwap inicio">
+					<img src="/sodaswap/logo.png" alt="SodaSwap" />
+				</a>
+				<div class="nav-links">
+					<a href="#como-funciona">Como funciona</a>
+					<a href="#beneficios">Beneficios</a>
+					<a class="nav-cta" href="#reserva">Reservar</a>
+				</div>
+			</nav>
+
+			<div class="hero-grid">
+				<div class="hero-copy">
+					<p class="eyebrow">Recarga e intercambio movil de cilindros SodaStream</p>
+					<h1>Tu cilindro lleno, sin moverte de casa.</h1>
+					<p class="hero-text">
+						SodaSwap lleva una unidad movil equipada hasta tu puerta para cambiar o recargar
+						cilindros SodaStream con un proceso rapido, seguro y sustentable.
+					</p>
+					<div class="hero-actions">
+						<a class="button primary" href="#reserva">Reservar recarga</a>
+						<a class="button secondary" href="#como-funciona">Ver como funciona</a>
+					</div>
+					<div class="metrics" aria-label="Beneficios destacados">
+						<div>
+							<strong>10 min</strong>
+							<span>servicio express</span>
+						</div>
+						<div>
+							<strong>$7.500</strong>
+							<span>desde 3 tanques</span>
+						</div>
+						<div>
+							<strong>CO2</strong>
+							<span>reutilizable</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="hero-visual" aria-label="Unidad movil SodaSwap">
+					<div class="glow-card">
+						<img src="/sodaswap/mobile-service.png" alt="Camioneta y sistema movil SodaSwap" />
+					</div>
+					<div class="floating-card card-speed">
+						<span>⚡</span>
+						<strong>Rapido</strong>
+						<p>Programas la visita y seguimos el recorrido.</p>
+					</div>
+					<div class="floating-card card-eco">
+						<span>♻</span>
+						<strong>Sustentable</strong>
+						<p>Reutilizamos cilindros y reducimos residuos.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section image-story" aria-label="Concepto SodaSwap">
+			<div class="section-heading">
+				<p class="eyebrow">Una experiencia estilo delivery</p>
+				<h2>Intercambio móvil, trazable y listo para operar.</h2>
+			</div>
+			<div class="story-grid">
+				<article class="story-card large">
+					<img src="/sodaswap/cylinders.png" alt="Cilindro vacio y cilindro lleno SodaSwap" />
+					<div>
+						<span class="pill">Cambio inteligente</span>
+						<h3>Del cilindro vacío al lleno en minutos</h3>
+						<p>Retiramos el tanque vacío, verificamos el peso y entregamos uno listo para usar.</p>
+					</div>
+				</article>
+				<article class="story-card">
+					<img src="/sodaswap/mobile-service.png" alt="Sistema de recarga instalado en camioneta" />
+					<div>
+						<span class="pill">Unidad equipada</span>
+						<h3>Todo dentro de la camioneta</h3>
+						<p>Tanque madre, reguladores, balanza, seguridad y adaptadores SodaStream.</p>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="section steps" id="como-funciona">
+			<div class="section-heading centered">
+				<p class="eyebrow">Como funciona</p>
+				<h2>Reserva, recibí la unidad móvil y seguí disfrutando tus burbujas.</h2>
+			</div>
+			<div class="steps-grid">
+				<article>
+					<span>1</span>
+					<h3>Programas</h3>
+					<p>Elegís ubicación, horario y cantidad de tanques.</p>
+				</article>
+				<article>
+					<span>2</span>
+					<h3>Llegamos</h3>
+					<p>La unidad SodaSwap va a tu domicilio con equipamiento certificado.</p>
+				</article>
+				<article>
+					<span>3</span>
+					<h3>Recargamos</h3>
+					<p>Hacemos el cambio o recarga del cilindro dentro de la unidad móvil.</p>
+				</article>
+				<article>
+					<span>4</span>
+					<h3>Verificamos</h3>
+					<p>Controlamos peso, sellado y seguridad antes de la entrega.</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="section benefits" id="beneficios">
+			<div class="benefit-copy">
+				<p class="eyebrow">Beneficios</p>
+				<h2>La comodidad de una app logística aplicada a tus cilindros.</h2>
+				<p>
+					SodaSwap combina operación móvil, experiencia simple y una estética moderna para
+					convertir la recarga de CO2 en un servicio cotidiano.
+				</p>
+			</div>
+			<div class="benefit-grid">
+				<article>
+					<span>⏱</span>
+					<h3>Rapido</h3>
+					<p>Servicio express, sin filas ni esperas innecesarias.</p>
+				</article>
+				<article>
+					<span>🏠</span>
+					<h3>Comodo</h3>
+					<p>Nos movemos por vos y coordinamos en tu horario.</p>
+				</article>
+				<article>
+					<span>🛡</span>
+					<h3>Seguro</h3>
+					<p>Proceso controlado con medicion y equipo de seguridad.</p>
+				</article>
+				<article>
+					<span>🌱</span>
+					<h3>Sustentable</h3>
+					<p>Reutilizamos cilindros y promovemos menor descarte.</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="section reservation" id="reserva">
+			<div class="reservation-copy">
+				<p class="eyebrow">Reserva online</p>
+				<h2>Calculá tu recarga y enviá el pedido por WhatsApp.</h2>
+				<p>
+					Completá tus datos y el total se actualiza automáticamente. Desde 3 tanques aplicamos
+					precio especial de $7.500 por unidad.
+				</p>
+				<div class="pricing-note">
+					<span>1 o 2 tanques: $8.000 c/u</span>
+					<span>3 o más tanques: $7.500 c/u</span>
+				</div>
+			</div>
+
+			<form class="booking-card" id="booking-form">
+				<div class="field">
+					<label for="name">Nombre y apellido</label>
+					<input id="name" name="name" type="text" placeholder="Ej: Mateo Perez" required />
+				</div>
+				<div class="field">
+					<label for="address">Ubicación / dirección</label>
+					<input id="address" name="address" type="text" placeholder="Calle, número y zona" required />
+				</div>
+				<div class="field-row">
+					<div class="field">
+						<label for="time">Hora deseada</label>
+						<input id="time" name="time" type="time" required />
+					</div>
+					<div class="field">
+						<label for="tanks">Cantidad de tanques</label>
+						<input id="tanks" name="tanks" type="number" min="1" value="1" required />
+					</div>
+				</div>
+
+				<div class="summary" aria-live="polite">
+					<div>
+						<span>Cantidad</span>
+						<strong><span id="summary-tanks">1</span> tanque</strong>
+					</div>
+					<div>
+						<span>Subtotal</span>
+						<strong id="summary-subtotal">$8.000</strong>
+					</div>
+					<div>
+						<span>Ahorro aplicado</span>
+						<strong id="summary-savings">$0</strong>
+					</div>
+					<div class="total-row">
+						<span>Total</span>
+						<strong id="summary-total">$8.000</strong>
+					</div>
+				</div>
+
+				<a class="button whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noreferrer">
+					Reservar por WhatsApp
+				</a>
+
+				<div class="payment-card">
+					<div>
+						<span class="pill">Mercado Pago</span>
+						<h3>Pago digital</h3>
+						<p>
+							Podés copiar el alias y enviar el comprobante por WhatsApp.
+						</p>
+					</div>
+					<div class="alias-row">
+						<code id="mp-alias">sodaswap.mp</code>
+						<button type="button" id="copy-alias">Copiar alias</button>
+					</div>
+					<p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+				</div>
+			</form>
+		</section>
+	</main>
 </Layout>
+
+<script is:inline>
+	const WHATSAPP_NUMBER = "59800000000";
+
+	const form = document.querySelector("#booking-form");
+	const nameInput = document.querySelector("#name");
+	const addressInput = document.querySelector("#address");
+	const timeInput = document.querySelector("#time");
+	const tanksInput = document.querySelector("#tanks");
+	const tanksSummary = document.querySelector("#summary-tanks");
+	const subtotalSummary = document.querySelector("#summary-subtotal");
+	const savingsSummary = document.querySelector("#summary-savings");
+	const totalSummary = document.querySelector("#summary-total");
+	const whatsappLink = document.querySelector("#whatsapp-link");
+	const copyAliasButton = document.querySelector("#copy-alias");
+	const copyFeedback = document.querySelector("#copy-feedback");
+	const mpAlias = document.querySelector("#mp-alias");
+
+	const currency = new Intl.NumberFormat("es-UY", {
+		style: "currency",
+		currency: "UYU",
+		maximumFractionDigits: 0,
+	});
+
+	const getQuote = () => {
+		const tanks = Math.max(Number(tanksInput.value) || 1, 1);
+		const regularTotal = tanks * 8000;
+		const unitPrice = tanks >= 3 ? 7500 : 8000;
+		const total = tanks * unitPrice;
+		const savings = regularTotal - total;
+
+		return { tanks, unitPrice, total, savings };
+	};
+
+	const buildMessage = ({ tanks, total }) => {
+		return `Hola SodaSwap, quiero solicitar una recarga.
+Nombre: ${nameInput.value || "-"}
+Ubicación: ${addressInput.value || "-"}
+Hora: ${timeInput.value || "-"}
+Cantidad de tanques: ${tanks}
+Total: ${currency.format(total)}`;
+	};
+
+	const updateQuote = () => {
+		const quote = getQuote();
+		tanksInput.value = quote.tanks;
+		tanksSummary.textContent = String(quote.tanks);
+		subtotalSummary.textContent = currency.format(quote.total);
+		savingsSummary.textContent = quote.savings > 0 ? currency.format(quote.savings) : "$0";
+		totalSummary.textContent = currency.format(quote.total);
+		whatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+			buildMessage(quote),
+		)}`;
+	};
+
+	form.addEventListener("input", updateQuote);
+	form.addEventListener("submit", (event) => event.preventDefault());
+	whatsappLink.addEventListener("click", (event) => {
+		if (!form.reportValidity()) {
+			event.preventDefault();
+		}
+	});
+
+	copyAliasButton.addEventListener("click", async () => {
+		await navigator.clipboard.writeText(mpAlias.textContent);
+		copyFeedback.textContent = "Alias copiado. Enviá el comprobante por WhatsApp.";
+	});
+
+	updateQuote();
+</script>
+
+<style>
+	:global(:root) {
+		--blue: #00aeef;
+		--blue-dark: #0673bd;
+		--green: #7ee02f;
+		--green-dark: #4caf18;
+		--ink: #082033;
+		--muted: #5e7487;
+		--line: rgba(8, 32, 51, 0.1);
+		--surface: rgba(255, 255, 255, 0.82);
+		--shadow: 0 24px 80px rgba(6, 115, 189, 0.18);
+	}
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	img {
+		display: block;
+		max-width: 100%;
+	}
+
+	.site-shell {
+		overflow-x: hidden;
+		background:
+			radial-gradient(circle at 15% 12%, rgba(0, 174, 239, 0.22), transparent 32rem),
+			radial-gradient(circle at 82% 2%, rgba(126, 224, 47, 0.24), transparent 30rem),
+			linear-gradient(180deg, #f5fbff 0%, #ffffff 48%, #effaff 100%);
+	}
+
+	.hero,
+	.section {
+		width: min(1180px, calc(100% - 40px));
+		margin: 0 auto;
+	}
+
+	.hero {
+		min-height: 100vh;
+		padding: 26px 0 80px;
+	}
+
+	.nav {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 24px;
+		padding: 14px 18px;
+		border: 1px solid rgba(255, 255, 255, 0.72);
+		border-radius: 999px;
+		background: rgba(255, 255, 255, 0.72);
+		box-shadow: 0 20px 60px rgba(8, 32, 51, 0.08);
+		backdrop-filter: blur(18px);
+		position: fixed;
+		top: 16px;
+		left: 50%;
+		width: min(1180px, calc(100% - 40px));
+		transform: translateX(-50%);
+		z-index: 100;
+	}
+
+	.brand img {
+		width: 180px;
+		filter: drop-shadow(0 10px 22px rgba(0, 174, 239, 0.18));
+	}
+
+	.nav-links {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		color: #365366;
+		font-size: 0.94rem;
+		font-weight: 700;
+	}
+
+	.nav-links a {
+		padding: 10px 14px;
+		border-radius: 999px;
+		transition:
+			background 0.2s ease,
+			color 0.2s ease,
+			transform 0.2s ease;
+	}
+
+	.nav-links a:hover {
+		background: rgba(0, 174, 239, 0.1);
+		color: var(--blue-dark);
+		transform: translateY(-1px);
+	}
+
+	.nav-links .nav-cta {
+		color: white;
+		background: linear-gradient(135deg, var(--blue), var(--green));
+		box-shadow: 0 12px 30px rgba(0, 174, 239, 0.24);
+	}
+
+	.hero-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
+		align-items: center;
+		gap: 56px;
+		padding-top: 84px;
+	}
+
+	.hero-copy {
+		animation: rise-in 0.8s ease both;
+	}
+
+	.eyebrow {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		margin: 0 0 16px;
+		color: var(--blue-dark);
+		font-size: 0.8rem;
+		font-weight: 900;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+	}
+
+	.eyebrow::before {
+		content: "";
+		width: 10px;
+		height: 10px;
+		border-radius: 999px;
+		background: linear-gradient(135deg, var(--blue), var(--green));
+		box-shadow: 0 0 0 8px rgba(0, 174, 239, 0.1);
+	}
+
+	h1,
+	h2,
+	h3,
+	p {
+		margin-top: 0;
+	}
+
+	h1 {
+		max-width: 720px;
+		margin-bottom: 22px;
+		color: var(--ink);
+		font-size: clamp(3.3rem, 8vw, 6.8rem);
+		line-height: 0.9;
+		letter-spacing: -0.08em;
+	}
+
+	h2 {
+		margin-bottom: 16px;
+		color: var(--ink);
+		font-size: clamp(2.2rem, 4.2vw, 4.3rem);
+		line-height: 0.98;
+		letter-spacing: -0.06em;
+	}
+
+	h3 {
+		margin-bottom: 10px;
+		color: var(--ink);
+		font-size: 1.2rem;
+		letter-spacing: -0.03em;
+	}
+
+	p {
+		color: var(--muted);
+		line-height: 1.65;
+	}
+
+	.hero-text {
+		max-width: 620px;
+		margin-bottom: 28px;
+		font-size: 1.14rem;
+	}
+
+	.hero-actions,
+	.pricing-note {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 14px;
+	}
+
+	.button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 54px;
+		padding: 0 24px;
+		border: 0;
+		border-radius: 18px;
+		font-weight: 900;
+		cursor: pointer;
+		transition:
+			transform 0.22s ease,
+			box-shadow 0.22s ease,
+			background 0.22s ease;
+	}
+
+	.button:hover {
+		transform: translateY(-2px);
+	}
+
+	.primary,
+	.whatsapp {
+		color: white;
+		background: linear-gradient(135deg, var(--blue), var(--green));
+		box-shadow: 0 18px 40px rgba(0, 174, 239, 0.26);
+	}
+
+	.secondary {
+		color: var(--blue-dark);
+		background: white;
+		box-shadow: inset 0 0 0 1px var(--line);
+	}
+
+	.metrics {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 14px;
+		margin-top: 34px;
+	}
+
+	.metrics div,
+	.benefit-grid article,
+	.steps-grid article,
+	.booking-card,
+	.story-card {
+		border: 1px solid rgba(255, 255, 255, 0.72);
+		background: var(--surface);
+		box-shadow: var(--shadow);
+		backdrop-filter: blur(18px);
+	}
+
+	.metrics div {
+		padding: 18px;
+		border-radius: 24px;
+	}
+
+	.metrics strong {
+		display: block;
+		color: var(--ink);
+		font-size: 1.6rem;
+		letter-spacing: -0.04em;
+	}
+
+	.metrics span {
+		color: var(--muted);
+		font-size: 0.86rem;
+		font-weight: 700;
+	}
+
+	.hero-visual {
+		position: relative;
+		animation: rise-in 0.8s 0.12s ease both;
+	}
+
+	.glow-card {
+		padding: 10px;
+		border-radius: 34px;
+		background:
+			linear-gradient(white, white) padding-box,
+			linear-gradient(135deg, var(--blue), var(--green)) border-box;
+		border: 1px solid transparent;
+		box-shadow: 0 30px 90px rgba(0, 174, 239, 0.28);
+		transform: rotate(1deg);
+	}
+
+	.glow-card img {
+		border-radius: 26px;
+	}
+
+	.floating-card {
+		position: absolute;
+		width: 210px;
+		padding: 18px;
+		border: 1px solid rgba(255, 255, 255, 0.78);
+		border-radius: 24px;
+		background: rgba(255, 255, 255, 0.86);
+		box-shadow: 0 20px 60px rgba(8, 32, 51, 0.16);
+		animation: float 5s ease-in-out infinite;
+	}
+
+	.floating-card span {
+		display: grid;
+		width: 42px;
+		height: 42px;
+		margin-bottom: 10px;
+		place-items: center;
+		border-radius: 14px;
+		background: rgba(0, 174, 239, 0.12);
+	}
+
+	.floating-card strong {
+		display: block;
+		margin-bottom: 4px;
+		color: var(--ink);
+	}
+
+	.floating-card p {
+		margin: 0;
+		font-size: 0.86rem;
+		line-height: 1.4;
+	}
+
+	.card-speed {
+		top: -28px;
+		right: -18px;
+	}
+
+	.card-eco {
+		left: -26px;
+		bottom: -30px;
+		animation-delay: 1.2s;
+	}
+
+	.section {
+		padding: 84px 0;
+	}
+
+	.section-heading {
+		max-width: 760px;
+		margin-bottom: 34px;
+	}
+
+	.centered {
+		margin-right: auto;
+		margin-left: auto;
+		text-align: center;
+	}
+
+	.centered .eyebrow {
+		justify-content: center;
+	}
+
+	.story-grid {
+		display: grid;
+		grid-template-columns: 1.05fr 0.95fr;
+		gap: 22px;
+	}
+
+	.story-card {
+		overflow: hidden;
+		border-radius: 34px;
+	}
+
+	.story-card img {
+		width: 100%;
+		height: 310px;
+		object-fit: cover;
+	}
+
+	.story-card.large img {
+		height: 430px;
+		background: #050505;
+		object-fit: contain;
+	}
+
+	.story-card div {
+		padding: 26px;
+	}
+
+	.pill {
+		display: inline-flex;
+		margin-bottom: 12px;
+		padding: 7px 12px;
+		border-radius: 999px;
+		color: var(--green-dark);
+		background: rgba(126, 224, 47, 0.14);
+		font-size: 0.78rem;
+		font-weight: 900;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+	}
+
+	.steps-grid {
+		display: grid;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		gap: 18px;
+	}
+
+	.steps-grid article,
+	.benefit-grid article {
+		padding: 26px;
+		border-radius: 28px;
+		transition:
+			transform 0.22s ease,
+			box-shadow 0.22s ease;
+	}
+
+	.steps-grid article:hover,
+	.benefit-grid article:hover {
+		transform: translateY(-6px);
+		box-shadow: 0 28px 90px rgba(0, 174, 239, 0.22);
+	}
+
+	.steps-grid span,
+	.benefit-grid span {
+		display: grid;
+		width: 52px;
+		height: 52px;
+		margin-bottom: 18px;
+		place-items: center;
+		border-radius: 18px;
+		color: white;
+		background: linear-gradient(135deg, var(--blue), var(--green));
+		font-weight: 900;
+		box-shadow: 0 12px 28px rgba(0, 174, 239, 0.22);
+	}
+
+	.benefits,
+	.reservation {
+		display: grid;
+		grid-template-columns: 0.82fr 1.18fr;
+		align-items: start;
+		gap: 36px;
+	}
+
+	.benefit-copy,
+	.reservation-copy {
+		position: sticky;
+		top: 110px;
+	}
+
+	.benefit-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 18px;
+	}
+
+	.reservation {
+		padding-bottom: 110px;
+	}
+
+	.pricing-note span {
+		padding: 12px 14px;
+		border: 1px solid var(--line);
+		border-radius: 999px;
+		color: var(--blue-dark);
+		background: white;
+		font-weight: 900;
+	}
+
+	.booking-card {
+		padding: 28px;
+		border-radius: 34px;
+	}
+
+	.field-row {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 16px;
+	}
+
+	.field {
+		margin-bottom: 16px;
+	}
+
+	label {
+		display: block;
+		margin-bottom: 8px;
+		color: var(--ink);
+		font-size: 0.9rem;
+		font-weight: 900;
+	}
+
+	input {
+		width: 100%;
+		min-height: 54px;
+		padding: 0 16px;
+		border: 1px solid rgba(8, 32, 51, 0.12);
+		border-radius: 18px;
+		color: var(--ink);
+		background: rgba(255, 255, 255, 0.9);
+		font: inherit;
+		outline: 0;
+		transition:
+			border-color 0.2s ease,
+			box-shadow 0.2s ease;
+	}
+
+	input:focus {
+		border-color: var(--blue);
+		box-shadow: 0 0 0 4px rgba(0, 174, 239, 0.12);
+	}
+
+	.summary {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 12px;
+		margin: 10px 0 18px;
+	}
+
+	.summary div {
+		padding: 16px;
+		border-radius: 20px;
+		background: #f2faff;
+	}
+
+	.summary span {
+		display: block;
+		margin-bottom: 6px;
+		color: var(--muted);
+		font-size: 0.82rem;
+		font-weight: 800;
+	}
+
+	.summary strong {
+		color: var(--ink);
+		font-size: 1.2rem;
+		letter-spacing: -0.03em;
+	}
+
+	.summary .total-row {
+		color: white;
+		background: linear-gradient(135deg, var(--blue), var(--green));
+	}
+
+	.total-row span,
+	.total-row strong {
+		color: white;
+	}
+
+	.whatsapp {
+		width: 100%;
+		margin-bottom: 18px;
+	}
+
+	.payment-card {
+		display: grid;
+		gap: 16px;
+		padding: 20px;
+		border: 1px solid var(--line);
+		border-radius: 26px;
+		background: white;
+	}
+
+	.payment-card h3 {
+		margin-bottom: 6px;
+	}
+
+	.alias-row {
+		display: flex;
+		gap: 10px;
+	}
+
+	code {
+		flex: 1;
+		padding: 14px 16px;
+		border-radius: 16px;
+		color: var(--blue-dark);
+		background: #effaff;
+		font-size: 1rem;
+		font-weight: 900;
+	}
+
+	.alias-row button {
+		border: 0;
+		border-radius: 16px;
+		color: white;
+		background: var(--ink);
+		font: inherit;
+		font-weight: 900;
+		padding: 0 18px;
+		cursor: pointer;
+	}
+
+	.copy-feedback {
+		min-height: 22px;
+		margin: 0;
+		color: var(--green-dark);
+		font-size: 0.9rem;
+		font-weight: 800;
+	}
+
+	@keyframes rise-in {
+		from {
+			opacity: 0;
+			transform: translateY(26px);
+		}
+
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+
+	@keyframes float {
+		0%,
+		100% {
+			transform: translateY(0);
+		}
+
+		50% {
+			transform: translateY(-12px);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		* {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			scroll-behavior: auto !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+
+	@media (max-width: 980px) {
+		.hero-grid,
+		.benefits,
+		.reservation,
+		.story-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.hero-grid {
+			padding-top: 56px;
+		}
+
+		.benefit-copy,
+		.reservation-copy {
+			position: static;
+		}
+
+		.steps-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+
+	@media (max-width: 680px) {
+		.hero,
+		.section {
+			width: min(100% - 28px, 1180px);
+		}
+
+		.hero {
+			padding-top: 14px;
+		}
+
+		.nav {
+			align-items: flex-start;
+			border-radius: 28px;
+			flex-direction: column;
+		}
+
+		.brand img {
+			width: 150px;
+		}
+
+		.nav-links {
+			width: 100%;
+			justify-content: space-between;
+			gap: 4px;
+			font-size: 0.8rem;
+		}
+
+		.nav-links a {
+			padding: 9px 8px;
+		}
+
+		.hero-grid {
+			grid-template-columns: 1fr;
+			gap: 38px;
+		}
+
+		h1 {
+			font-size: clamp(3rem, 17vw, 4.2rem);
+		}
+
+		h2 {
+			font-size: clamp(2rem, 12vw, 3.2rem);
+		}
+
+		.metrics,
+		.steps-grid,
+		.benefit-grid,
+		.field-row,
+		.summary {
+			grid-template-columns: 1fr;
+		}
+
+		.floating-card {
+			position: static;
+			width: 100%;
+			margin-top: 12px;
+		}
+
+		.story-card.large img,
+		.story-card img {
+			height: 260px;
+		}
+
+		.booking-card {
+			padding: 18px;
+			border-radius: 26px;
+		}
+
+		.alias-row {
+			flex-direction: column;
+		}
+
+		.alias-row button {
+			min-height: 48px;
+		}
+	}
+</style>
